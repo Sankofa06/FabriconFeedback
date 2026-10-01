@@ -1,5 +1,9 @@
 # Repository Guidelines
 
+## Required Common Workforce
+
+This repository inherits the global `Common Workforce and Assurance Workflow` from `~/.codex/AGENTS.md`. Invoke the global `full-workforce` skill for explicit workforce requests and qualifying cross-system or release-critical Program work. The skill coordinates agents but does not widen this repository's authority or release boundaries.
+
 ## Project Structure & Module Organization
 
 FabriconFeedback is the public support site, feedback board, and GitHub Issues queue for Fabricon Aerospace. The site is intentionally simple: `index.html`, `feedback.html`, `privacy.html`, and `assets/` are served by GitHub Pages; `worker/` contains the Cloudflare Worker relay used for no-account issue creation; `.github/ISSUE_TEMPLATE/` contains public issue templates; `.github/workflows/` contains the issue bridge. There is no bundler or generated source.
